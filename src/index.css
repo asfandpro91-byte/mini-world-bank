@@ -10,7 +10,7 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background: linear-gradient(to br, #0A0A15, #1a1a2e, #0A0A15);
+  background: linear-gradient(to bottom right, #0A0A15, #1a1a2e, #0A0A15);
   color: #fff;
 }
 
